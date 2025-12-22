@@ -189,3 +189,136 @@ footer {
         padding: 15px;
     }
 }
+
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    color: #1a4d2e;
+}
+
+.hero .intro {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 15px auto 30px auto;
+}
+
+.hero-image {
+    margin-bottom: 20px;
+}
+
+/* 特色功能網格 (Feature Grid) */
+.feature-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.feature-item {
+    flex: 1;
+    background-color: #f0fff0; /* 非常淺的綠色 */
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+.feature-item h4 a {
+    color: #1a4d2e;
+    font-size: 1.5em;
+}
+
+/* 按鈕樣式 (Button) */
+.button {
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white !important; /* 覆蓋 nav 連結的顏色 */
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #2e8b57;
+}
+
+/* 熱門文章區塊 */
+.topic-content {
+    background-color: #fff8e1; /* 淺黃色背景突顯內容 */
+    border: 1px solid #ffe082;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.read-more {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+/* 響應式調整 */
+@media (max-width: 600px) {
+    .feature-grid {
+        flex-direction: column; /* 小螢幕下垂直堆疊 */
+    }
+}
+
+/* 表格樣式 */
+.comparison-style {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.95em;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-style thead tr {
+    background-color: #1a4d2e;
+    color: #ffffff;
+    text-align: left;
+}
+
+.comparison-style th,
+.comparison-style td {
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+}
+
+.comparison-style tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.comparison-style tbody tr:last-of-type {
+    border-bottom: 2px solid #1a4d2e;
+}
+
+/* 詳細分類區塊 */
+.class-block {
+    margin-bottom: 40px;
+}
+
+.class-block h3 {
+    border-left: 4px solid #4CAF50;
+    padding-left: 15px;
+}
+
+.class-block ul {
+    margin: 15px 0;
+    padding-left: 40px;
+}
+
+.class-block li {
+    margin-bottom: 8px;
+}
